@@ -1,11 +1,11 @@
 # Welcome to the ArmA-3-Missions wiki!
 
-Soviet Afghan
+[Soviet Afghan](https://github.com/Schlaak/ArmA-3-Missions/wiki/Soviet-Afghan)
 
-Germany WWIII
+[Germany WWIII](https://github.com/Schlaak/ArmA-3-Missions/wiki/Germany-WWIII)
 
 ***
 
-Scripts
+[Scripts](https://github.com/Schlaak/ArmA-3-Missions/wiki/01---Scripts)
 
-Functions
+[Functions](https://github.com/Schlaak/ArmA-3-Missions/wiki/02---Functions)
