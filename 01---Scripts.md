@@ -13,46 +13,46 @@ This page is used to describe scripts used within all throughout the Missions / 
 ***
 
 ## Schlaak
-* Counterattack.sqf
+Counterattack.sqf
 
-`Spawns waves of predefined groups to advance on position
-Dependencies: combatmodevehicle.sqf, defineTroops.sqf, surrenderflee.sqf`
+* Spawns waves of predefined groups to advance on position
+* Dependencies: combatmodevehicle.sqf, defineTroops.sqf, surrenderflee.sqf
 
-* Postprocessing.sqf
+Postprocessing.sqf
 
-* Schlaak_vars.sqf
-
-
-`Defines global variables for the mission used by or for the scripts.
-correlates with: surrenderflee.sqf`
-
-* ambienteflyby.sqf
+Schlaak_vars.sqf
 
 
-`Lets ambiente flyby`
+* Defines global variables for the mission used by or for the scripts.
+* correlates with: surrenderflee.sqf
 
-* antioffroad.sqf
+ambienteflyby.sqf
 
-* burn.sqf
 
-* combatmodevehicle.sqf
+* Lets ambiente flyby
 
-* defineTroops.sqf
+antioffroad.sqf
 
-* dushman.sqf
+burn.sqf
 
-* garrison.sqf
+combatmodevehicle.sqf
 
-* introtext.sqf
+defineTroops.sqf
 
-* kofferradio.sqf
+dushman.sqf
 
-* radio.sqf
+garrison.sqf
 
-* rnd_shoteranim.sqf
+introtext.sqf
 
-* sovietuniform.sqf
+kofferradio.sqf
 
-* surrenderflee.sqf
+radio.sqf
 
-* talk.sqf 
+rnd_shoteranim.sqf
+
+sovietuniform.sqf
+
+surrenderflee.sqf
+
+talk.sqf 
