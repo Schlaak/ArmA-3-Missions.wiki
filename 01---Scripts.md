@@ -21,6 +21,8 @@ _Dependencies: combatmodevehicle.sqf, defineTroops.sqf, surrenderflee.sqf_
 
 ### Postprocessing.sqf
 
+Executed or included via initplayerlocal.sqf. Applies post processing effects. Todo: has te be parameterisized or smthng.
+
 ### Schlaak_vars.sqf
 
 
@@ -81,4 +83,7 @@ equips unit with soviet uniform m83 Butan camo
 
 Units will flee or surrender & be eventually deleted, gives score for mercy & counts groups fleeing or retreating after retreat.
 
-### talk.sqf 
+### talk.sqf
+
+Lets Squadmembers talk random sentences.
+Todo: condition !incombat
