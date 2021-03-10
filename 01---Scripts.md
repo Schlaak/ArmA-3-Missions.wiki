@@ -2,57 +2,58 @@
 This page is used to describe scripts used within all throughout the Missions / Framework.
 
 ## Ir0nsight
-* bombrun.sqf
-* drone_support.sqf
-* flyby.sqf
-* irn_library.sqf
-* order_supply.sqf
-* queue_supply.sqf
-* stalkerFSM.sqf 
+### bombrun.sqf
+### drone_support.sqf
+### flyby.sqf
+### irn_library.sqf
+### order_supply.sqf
+### queue_supply.sqf
+### stalkerFSM.sqf 
 
 ***
 
 ## Schlaak
-Counterattack.sqf
+### Counterattack.sqf
 
-* **Spawns waves of predefined groups to advance on position.**
+**Spawns waves of predefined groups to advance on position.**
+
 _Dependencies: combatmodevehicle.sqf, defineTroops.sqf, surrenderflee.sqf_
 
-Postprocessing.sqf
+### Postprocessing.sqf
 
-Schlaak_vars.sqf
+### Schlaak_vars.sqf
 
 
-* **Defines global variables for the mission used by or for the scripts.**
+**Defines global variables for the mission used by or for the scripts.**
 _correlates with: surrenderflee.sqf_
 
-ambienteflyby.sqf
+### ambienteflyby.sqf
 
 
-* **Lets ambiente flyby.**
+**Lets ambiente flyby.**
 
-antioffroad.sqf
+### antioffroad.sqf
 
-burn.sqf
+### burn.sqf
 
-combatmodevehicle.sqf
+### combatmodevehicle.sqf
 
-defineTroops.sqf
+### defineTroops.sqf
 
-dushman.sqf
+### dushman.sqf
 
-garrison.sqf
+### garrison.sqf
 
-introtext.sqf
+### introtext.sqf
 
-kofferradio.sqf
+### kofferradio.sqf
 
-radio.sqf
+### radio.sqf
 
-rnd_shoteranim.sqf
+### rnd_shoteranim.sqf
 
-sovietuniform.sqf
+### sovietuniform.sqf
 
-surrenderflee.sqf
+### surrenderflee.sqf
 
-talk.sqf 
+### talk.sqf 
