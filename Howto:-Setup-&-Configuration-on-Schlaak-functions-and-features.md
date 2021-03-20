@@ -1,9 +1,21 @@
 # Description
 This is a description for the features and functions i implemented and how to set them up.
 
-## Features
+## Features:
+### Point of Interest (PoI) System
+### Wounded and fleeing simulation
+### Eventhandlers
+### Postprocessing
+### Counterattack
+### Garrison
+### Anti-Offroad
+### Burning objects
+### Ambiente Flyby
+### Typetext
+### Squadchatter
 
-## Parameters
+
+## Parameters:
 0. Schlaak_Playerside
 1. Schlaak_Hostiles
 2. Schlaak_Afghanmode
@@ -25,7 +37,7 @@ This is a description for the features and functions i implemented and how to se
 18. PoI3 maximal distance
 19. PoI3 object distance
 
-## Functions
+## Functions:
 * FireEffects
 spawns burning or smoke effects
 * FireEffects2
