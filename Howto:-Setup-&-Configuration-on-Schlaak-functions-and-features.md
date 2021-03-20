@@ -3,6 +3,16 @@ This is a description for the features and functions i implemented and how to se
 
 ## Features:
 ### Point of Interest (PoI) System
+The PoI-System may be well described as the core of this framework. It allows the missionmaker to define various points of interest throughout the map and use them to place compositions, objects or groups within.
+
+Currently 3 kinds of PoI´s are supported. Further, Road-PoI´s (useable for IED´s and Roadblocks), and maybe urban-Road-PoI´s, so to spawn just in the vincinity of a town / villag e.g. to fill it up with debris and garbage, are planned.
+
+The PoI-System is set up by doing the following:
+1. Place the Log_Schlaak_PoI_1, Log_Schlaak_PoI_2 and Log_Schlaak_PoI_3 logics as virtualAIsquad logics down.
+2. Synchronize some helper objects to these logics.
+3. Spread the helperobjects around desired areas where stuff should be placed.
+4. For PoI1 place gamelogics of the type "LocationFOB_F", PoI2 uses "LocationCamp_F" and PoI3 uses "LocationResupplyPoint_F".
+Each object of this gamelogic type will have all synchronized objects attached and will be evenly distributed throughout the corresponding PoI-Area.
 ### Wounded and fleeing simulation
 ### Eventhandlers
 ### Postprocessing
