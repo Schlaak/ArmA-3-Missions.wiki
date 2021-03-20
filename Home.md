@@ -5,7 +5,7 @@
 TODO
 
 ### Schlaak Features Framework
-[Setup & Configuration](https://github.com/Schlaak/ArmA-3-Missions/wiki/Soviet-Afghan)
+[Setup & Configuration](https://github.com/Schlaak/ArmA-3-Missions/wiki/Howto:-Setup-&-Configuration-on-Schlaak-functions-and-features)
 
 ### Framework Overview and Tree
 TODO
