@@ -7,8 +7,6 @@ This is a description for the features and functions i implemented and how to se
 0. Schlaak_Playerside
 1. Schlaak_Hostiles
 2. Schlaak_Afghanmode
-
-======Surrender & wounded
 3. Schlaak_dietime
 4. Schlaak_bodybagtime
 5. Schlaak_bagremovaltime
@@ -17,8 +15,6 @@ This is a description for the features and functions i implemented and how to se
 8. Schlaak_allowWounded
 9. Schlaak_surrenderTime
 10. Schlaak_surrenderCapTime
-
-======PoI´s
 11. PoI1 minimal distance
 12. PoI1 maximal distance
 13. PoI1 object distance
