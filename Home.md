@@ -1,5 +1,18 @@
 # Welcome to the ArmA-3-Missions wiki!
 
+## HOW TO:
+# Ir0nsight Features Framework
+TODO
+
+# Schlaak Features Framework
+[Setup & Configuration](https://github.com/Schlaak/ArmA-3-Missions/wiki/Soviet-Afghan)
+
+# Framework Overview and Tree
+TODO
+
+
+***
+
 ## Missions, Scenarios & Campaigns
 
 [Soviet Afghan](https://github.com/Schlaak/ArmA-3-Missions/wiki/Soviet-Afghan)
